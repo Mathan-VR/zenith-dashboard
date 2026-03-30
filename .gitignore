@@ -1,0 +1,23 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+.cache/
+
+# Environment variables (CRITICAL)
+.env
+.env.local
+.env.development.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor/System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
